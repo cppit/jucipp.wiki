@@ -1,4 +1,4 @@
-Welcome to the jucipp wiki!
+Welcome to the juCi++ wiki!
 
 ### Links
 * [Installation](https://github.com/cppit/jucipp/blob/master/docs/install.md)
